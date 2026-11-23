@@ -36,6 +36,17 @@ print(a, c)
 Después verificar con `referencias.py`. Explicar en un comentario qué sería
 equivalente en C y qué no.
 
+**Experimento extra:** cambiar `c = a[:]` por `c = a` produce:
+
+```
+[1, 2, 3, 4]
+[1, 2, 3, 4, 5] [1, 2, 3, 4, 5]
+```
+
+No es un error: ahora `a`, `b` y `c` apuntan a la **misma** lista, así que
+`c.append(5)` se ve desde los tres nombres (`a is c` es `True`). Con `a[:]`
+se crea otra lista y por eso `a` quedaba en `[1, 2, 3, 4]`.
+
 ### 2. Tipos y conversión
 Pedir dos números por `input()`, imprimir suma, resta, división y división entera.
 Manejar el caso de texto no numérico y el de divisor cero con `try/except`.
