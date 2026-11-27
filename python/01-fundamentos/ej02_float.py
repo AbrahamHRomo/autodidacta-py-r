@@ -37,7 +37,7 @@ try:
 
 except ValueError:
     # float("hola") falla igual que int("hola"): el texto no es un número.
-    print("Error: escribiste texto donde se esperaba un número entero.")
+    print("Error: escribiste texto donde se esperaba un número.")
 
 except ZeroDivisionError:
     # 8.0 / 0.0 también lanza ZeroDivisionError; no da infinito en Python.
