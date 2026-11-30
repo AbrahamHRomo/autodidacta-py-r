@@ -1,0 +1,3 @@
+perro gato perro
+casa perro gato sol
+luna sol sol perro
